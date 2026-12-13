@@ -1,0 +1,6 @@
+# arquivos do jogo ou gerados a partir dele (não versionar)
+ext/
+*.pak
+*.locres
+traducao_ptbr_completa.json
+__pycache__/
